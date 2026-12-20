@@ -4,7 +4,7 @@ import { createClient } from
 
 const SUPABASE_URL = 'https://pjlnmwurtmacwjymzusy.supabase.co';
 
-const SUPABASE_PUBLISHABLE_KEY = 'sb_publishable_0dvfCSfp76-UH_t9MGZf-g_lgduZDgL';
+const SUPABASE_PUBLISHABLE_KEY = 'hide';
 
 export const supabase = createClient(
     SUPABASE_URL,
